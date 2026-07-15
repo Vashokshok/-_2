@@ -5,6 +5,22 @@
     <title>Title</title>
 </head>
 <body>
+<h1>{{ title }}</h1>
 
+<h2>Языки программирования</h2>
+<ul>
+{% for skil in skils %}
+    <li> {{ skil }}</li>
+{% endfor %}
+</ul>
+<h2>Пользователи:</h2>
+<p>Имя: {{ user.name }}</p>
+<p>Возраст: {{ user.age }}</p>
+
+<h2>Локация: </h2>
+<ul>
+    <li>{{ location.0 }}</li>
+    <li>{{ location.1 }}</li>
+</ul>
 </body>
 </html>
